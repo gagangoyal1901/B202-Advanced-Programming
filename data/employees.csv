@@ -1,0 +1,7 @@
+id,name,department,type,rate,hours
+E001,Anna Weber,Finance,Salaried,3200.00,0
+E002,Daniel Fischer,Operations,Hourly,18.50,150.00
+E003,Lea Hoffmann,Human Resources,Salaried,2900.00,0
+E004,Max Wagner,Operations,Hourly,16.75,128.00
+E005,Sofia Klein,Sales,Salaried,3100.00,0
+E006,Jonas Becker,Sales,Hourly,19.20,96.50
